@@ -1,0 +1,41 @@
+{
+  "service": "bandcamp",
+  "artist": "RADIO PRAGUE",
+  "band_id": 1089568483,
+  "releases": [
+    {
+      "item_id": 3734909966,
+      "band_id": 1089568483,
+      "art_id": 1977948884,
+      "title": "From Winter Lands",
+      "artist": "RADIO PRAGUE",
+      "album_url": "https://radioprague.bandcamp.com/album/from-winter-lands",
+      "cover_url": "https://f4.bcbits.com/img/a1977948884_0",
+      "cover_path": null,
+      "raw_hash": "b0a90794dceea8bf3a7d6791e94d043753928647d9b21be1e908d4c2c407b9c3",
+      "jpg6_url": "https://simp6.selti-delivery.ru/images4/album_373490996659d061a07c850143.jpg",
+      "jpg6_thumb": "https://simp6.selti-delivery.ru/images4/album_373490996659d061a07c850143.th.jpg",
+      "track_covers_fetched": true,
+      "tracks": [],
+      "compressed_path": null,
+      "compressed_hash": null
+    },
+    {
+      "item_id": 2913968295,
+      "band_id": 1089568483,
+      "art_id": 1230651334,
+      "title": "Quand j'ai entendu le bruit, je me suis dit : \"Ca y est, c'est encore un camion…\"",
+      "artist": "RADIO PRAGUE",
+      "album_url": "https://radioprague.bandcamp.com/album/quand-jai-entendu-le-bruit-je-me-suis-dit-ca-y-est-cest-encore-un-camion",
+      "cover_url": "https://f4.bcbits.com/img/a1230651334_0",
+      "cover_path": null,
+      "raw_hash": "54879d966f8664f2a638c9773735b6ecf2ce0abb97b38dd52e62071955b684e9",
+      "jpg6_url": "https://simp6.selti-delivery.ru/images4/album_29139682958d3d6e93b7db2d25.jpg",
+      "jpg6_thumb": "https://simp6.selti-delivery.ru/images4/album_29139682958d3d6e93b7db2d25.th.jpg",
+      "track_covers_fetched": true,
+      "tracks": [],
+      "compressed_path": null,
+      "compressed_hash": null
+    }
+  ]
+}

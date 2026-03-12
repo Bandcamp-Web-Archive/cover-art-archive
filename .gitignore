@@ -1,0 +1,28 @@
+# Environment
+.env
+
+# Downloaded and compressed images (deleted after upload, but just in case)
+work/**/raw/
+work/**/compressed/
+
+# Metadata and hash indexes are intentionally kept — do not ignore work/ entirely
+# If you want to commit metadata, remove the lines below.
+# Otherwise, uncomment to exclude it:
+# work/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
